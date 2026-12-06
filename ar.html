@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد أبو شنب — مدير فني</title>
+<meta name="description" content="أعمال محمد أبو شنب — إدارة فنية، هوية بصرية، تصميم حملات ومطبوعات لمترو ألمانيا وBeymen وCTRL وكوب ٢٨ وغيرهم.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="محمد أبو شنب — مدير فني">
+<meta property="og:description" content="إدارة فنية، هوية بصرية، تصميم حملات ومطبوعات.">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics="">
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#000"/><text x="100" y="122" font-family="Helvetica,Arial" font-size="58" text-anchor="middle" fill="#fff">ع</text></svg></template>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#000;font-family:'IBM Plex Sans Arabic','Helvetica Neue',Helvetica,Arial,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+  ::selection{background:#fff;color:#000}
+  a{color:#fff;text-decoration:none}
+  a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  img{display:block}
+  [data-cell]:focus-visible,[data-svc]:focus-visible,button:focus-visible,a:focus-visible{outline:1px solid #fff;outline-offset:6px}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @media (hover:none){
+    [data-cell] img{opacity:1 !important}
+    [data-cell] [data-label]{color:#fff !important}
+  }
+  @media (max-width:900px){
+    [data-head]{grid-template-columns:1fr 1fr !important;row-gap:28px !important}
+    [data-grid]{grid-template-columns:repeat(2,1fr) !important;grid-auto-rows:auto !important;row-gap:56px !important}
+    [data-proj]{grid-template-columns:1fr !important}
+    [data-proj] > div:first-child{position:static !important}
+  }
+  @media (max-width:600px){
+    [data-look]{display:none !important}
+    [data-pill]{font-size:16px !important;padding:7px 14px !important}
+  }
+</style>
+</helmet>
+<div dir="rtl" style="min-height:100vh;background:#000;padding:0 0 120px">
+
+  <div data-head="" style="display:grid;grid-template-columns:repeat(7,1fr);gap:24px;padding:28px 28px 0;font-size:14px;line-height:1.5;animation:fadeIn .6s ease both">
+    <div>محمد أبو شنب</div>
+    <div>القاهرة ← ألمانيا<br>متاح لمشاريع جديدة</div>
+    <div>
+      <div>الخدمات</div>
+      <sc-for list="{{ services }}" as="s" hint-placeholder-count="5">
+        <div data-svc="" role="button" tabIndex="0" onClick="{{ s.open }}" onKeyDown="{{ s.key }}" style="padding-right:26px;cursor:pointer" style-hover="color:#8a8a8a">{{ s.name }}</div>
+      </sc-for>
+    </div>
+    <div>
+      <div>خدمات الذكاء الاصطناعي</div>
+      <sc-for list="{{ aiServices }}" as="s" hint-placeholder-count="3">
+        <div data-svc="" role="button" tabIndex="0" onClick="{{ s.open }}" onKeyDown="{{ s.key }}" style="padding-right:26px;cursor:pointer" style-hover="color:#8a8a8a">{{ s.name }}</div>
+      </sc-for>
+    </div>
+    <div>
+      <div>عملاء مختارون</div>
+      <div style="padding-right:26px">مترو ألمانيا</div>
+      <div style="padding-right:26px">تريفاجو</div>
+      <div style="padding-right:26px">فيراري الشرق الأوسط</div>
+      <div style="padding-right:26px">طلبات</div>
+      <div style="padding-right:26px">شيري الأردن</div>
+      <div style="padding-right:26px">كوب ٢٨ الإمارات</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:4px">
+      <a href="#" onClick="{{ openProfile }}">نبذة</a>
+      <a href="cv.html">السيرة الذاتية</a>
+    </div>
+    <div style="text-align:left;display:flex;flex-direction:column;gap:4px;align-items:flex-start">
+      <a href="mailto:ma7amed235@gmail.com">راسلني</a>
+      <a href="https://www.instagram.com/m0hammedayman" target="_blank" rel="noopener">إنستغرام</a>
+      <a href="https://www.linkedin.com/in/mohamedaboushanab/" target="_blank" rel="noopener">لينكدإن</a>
+      <a href="https://www.behance.net/mohamedaboushanab" target="_blank" rel="noopener">بيهانس</a>
+      <a href="index.html" lang="en" style="color:#8a8a8a;margin-top:8px" dir="ltr">EN</a>
+    </div>
+  </div>
+
+  <div style="height:22vh"></div>
+
+  <div style="{{ stageStyle }}">
+    <div data-grid="" style="display:grid;grid-template-columns:repeat(7,1fr);column-gap:26px;row-gap:40px;grid-auto-rows:auto;align-items:start;padding:0 28px">
+      <sc-for list="{{ cells }}" as="c" hint-placeholder-count="14">
+        <div data-cell="" role="button" tabIndex="0" aria-label="{{ c.alt }}" onMouseEnter="{{ c.enter }}" onMouseLeave="{{ c.leave }}" onFocus="{{ c.enter }}" onBlur="{{ c.leave }}" onClick="{{ c.open }}" onKeyDown="{{ c.key }}" style="cursor:pointer;transition:opacity .35s ease">
+          <div data-label="" style="display:flex;justify-content:space-between;align-items:baseline;font-size:18px;margin-bottom:12px;transition:color .35s ease;color:{{ c.labelColor }}">
+            <span>{{ c.name }}</span>
+            <span dir="ltr">{{ c.num }}</span>
+          </div>
+          <sc-if value="{{ c.hasPreview }}" hint-placeholder-val="{{ false }}">
+            <video src="{{ c.previewSrc }}" poster="{{ c.src }}" aria-label="{{ c.alt }}" autoplay loop muted playsinline preload="auto" onLoadedMetadata="{{ clipPrep }}" style="width:100%;max-height:370px;object-fit:contain;object-position:right top;transition:opacity .35s ease;opacity:{{ c.opacity }}"></video>
+          </sc-if>
+          <sc-if value="{{ c.noPreview }}" hint-placeholder-val="{{ true }}">
+            <img src="{{ c.src }}" alt="{{ c.alt }}" loading="lazy" style="width:100%;max-height:370px;object-fit:contain;object-position:right top;transition:opacity .35s ease;opacity:{{ c.opacity }}">
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <sc-if value="{{ isGallery }}" hint-placeholder-val="{{ false }}">
+    <div dir="rtl" style="position:fixed;inset:0;z-index:40;background:#000;overflow-y:auto;padding:96px 0 140px;animation:fadeIn .4s ease both">
+      <sc-for list="{{ galleryItems }}" as="g" hint-placeholder-count="3">
+        <figure role="button" tabIndex="0" aria-label="{{ g.alt }}" onClick="{{ g.open }}" onKeyDown="{{ g.key }}" style="margin:0 auto 96px;max-width:1100px;padding:0 28px;cursor:pointer">
+          <img src="{{ g.big }}" alt="{{ g.alt }}" loading="lazy" style="width:100%;height:auto">
+          <figcaption style="display:flex;justify-content:space-between;font-size:18px;margin-top:14px;color:#8a8a8a"><span>{{ g.name }}</span><span dir="ltr">{{ g.num }}</span></figcaption>
+        </figure>
+      </sc-for>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ hasService }}" hint-placeholder-val="{{ false }}">
+    <div dir="rtl" onClick="{{ closeService }}" style="position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.94);padding:120px 28px;overflow-y:auto;animation:fadeIn .3s ease both">
+      <div style="max-width:660px;font-size:18px;line-height:1.75">
+        <div style="font-size:24px;margin-bottom:18px">{{ svName }}</div>
+        <p style="margin:0 0 24px;text-wrap:pretty">{{ svDesc }}</p>
+        <p style="margin:0;color:#8a8a8a">اضغط في أي مكان أو على Esc للإغلاق.</p>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ isProfile }}" hint-placeholder-val="{{ false }}">
+    <div dir="rtl" onClick="{{ closeProfile }}" style="position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.94);padding:120px 28px;overflow-y:auto;animation:fadeIn .3s ease both">
+      <div style="max-width:660px;font-size:18px;line-height:1.75">
+        <p style="margin:0 0 24px">محمد أبو شنب مدير فني يعمل في الهوية البصرية وتصميم الحملات والمطبوعات — يشغل حالياً منصب المدير الفني الإقليمي في Business Wheel، وعمل سابقاً مع Chain Reaction وBoopin في دبي والقاهرة.</p>
+        <p style="margin:0 0 24px">أعماله تقع بين مقياس التجزئة الكبير وحرفة الطباعة: أنظمة حملات لمترو ألمانيا، وإدارة فنية للأزياء مع Beymen وCTRL، وهويات بصرية لـ Sigmund TV وBoand، إلى جانب ممارسة طويلة في تصميم الملصقات.</p>
+        <p style="margin:0;color:#8a8a8a">اضغط في أي مكان أو على Esc للإغلاق.</p>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ hasProject }}" hint-placeholder-val="{{ false }}">
+    <div ref="{{ projRef }}" dir="rtl" style="position:fixed;inset:0;z-index:70;background:#000;overflow-y:auto;animation:fadeIn .3s ease both">
+      <div data-proj="" style="display:grid;grid-template-columns:minmax(280px,34%) 1fr;align-items:start">
+        <div style="position:sticky;top:0;padding:28px 28px 60px;font-size:18px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px">
+            <span>{{ pName }}</span>
+            <button onClick="{{ closeProject }}" style="all:unset;cursor:pointer;font-size:18px;color:#8a8a8a;font-family:inherit" style-hover="color:#fff">رجوع</button>
+          </div>
+          <p style="margin:0 0 34px;font-size:clamp(17px,1.5vw,23px);line-height:1.5;text-wrap:pretty">{{ pDescription }}</p>
+          <div style="display:grid;grid-template-columns:24px 1fr 1fr;column-gap:18px;row-gap:2px;font-size:15px;line-height:1.7;color:#8a8a8a">
+            <div dir="ltr">1</div><div>العميل</div><div style="color:#fff">{{ pClient }}</div>
+            <div dir="ltr">2</div><div>التخصص</div><div style="color:#fff">{{ pDiscipline }}</div>
+            <div dir="ltr">3</div><div>الدور</div><div style="color:#fff">{{ pRole }}</div>
+            <div dir="ltr">4</div><div>السنة</div><div style="color:#fff" dir="ltr">{{ pYear }}</div>
+            <div dir="ltr">5</div><div>الصور</div><div style="color:#fff">{{ pCount }}</div>
+          </div>
+          <div style="display:flex;justify-content:space-between;gap:18px;margin-top:40px;font-size:15px;line-height:1.6">
+            <button onClick="{{ prevProject }}" style="all:unset;cursor:pointer;color:#8a8a8a;font-family:inherit;max-width:48%" style-hover="color:#fff">→ السابق<br><span style="color:#fff">{{ prevName }}</span></button>
+            <button onClick="{{ nextProject }}" style="all:unset;cursor:pointer;color:#8a8a8a;font-family:inherit;text-align:left;max-width:48%" style-hover="color:#fff">التالي ←<br><span style="color:#fff">{{ nextName }}</span></button>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:28px;padding:28px 28px 140px">
+          <sc-for list="{{ pVideos }}" as="vd" hint-placeholder-count="1">
+            <figure style="margin:0;text-align:center"><video src="{{ vd.src }}" poster="{{ vd.poster }}" controls playsinline preload="metadata" style="max-width:100%;max-height:88vh;background:#000"></video></figure>
+          </sc-for>
+          <sc-for list="{{ pImages }}" as="im" hint-placeholder-count="3">
+            <figure style="margin:0">
+              <img src="{{ im.src }}" alt="{{ im.alt }}" loading="eager" decoding="sync" onLoad="{{ capNatural }}" style="width:100%;height:auto">
+            </figure>
+          </sc-for>
+          <button onClick="{{ nextProject }}" style="all:unset;cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #232323;border-bottom:1px solid #232323;padding:26px 0;margin-top:40px;font-size:clamp(18px,2vw,30px)" style-hover="color:#8a8a8a">
+            <span>المشروع التالي — {{ nextName }}</span><span>←</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <div data-pill="" style="position:fixed;right:22px;bottom:22px;z-index:50;display:flex;gap:14px;font-size:18px;background:rgba(30,30,30,.72);backdrop-filter:blur(14px);border-radius:999px;padding:8px 16px">
+    <button onClick="{{ setGrid }}" style="all:unset;cursor:pointer;font-family:inherit;color:{{ gridColor }}">شبكة</button>
+    <button onClick="{{ setGallery }}" style="all:unset;cursor:pointer;font-family:inherit;color:{{ galleryColor }}">معرض</button>
+  </div>
+
+  <div data-pill="" data-look="" style="position:fixed;left:22px;bottom:22px;z-index:50;display:flex;gap:14px;font-size:18px;background:rgba(30,30,30,.72);backdrop-filter:blur(14px);border-radius:999px;padding:8px 16px">
+    <button onClick="{{ setNormal }}" style="all:unset;cursor:pointer;font-family:inherit;color:{{ normalColor }}">عادي</button>
+    <button onClick="{{ setTilt }}" style="all:unset;cursor:pointer;font-family:inherit;color:{{ tiltColor }}">مائل</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  state = { hover: null, mode: 'grid', look: 'normal', profile: false, project: null, service: null };
+  projRef = React.createRef();
+
+  serviceList = [
+    ['الإدارة الإبداعية', 'وضع الرؤية الإبداعية الشاملة لعلامة أو حملة — المفهوم، النغمة والتوجيه البصري الذي تُبنى عليه باقي التخصصات (تصميم، تصوير، حركة).'],
+    ['الإدارة الفنية', 'إدارة التصوير والستايلينغ في الاستوديو وفي الموقع — الاختيار، الديكور، الإضاءة والتكوين، من المفهوم إلى الاختيار النهائي.'],
+    ['الهوية البصرية وأنظمتها', 'شعار، خطوط، ألوان وأنظمة تطبيق تصمَّم لتصمد عبر التغليف، التجزئة، الرقمي والمطبوعات.'],
+    ['تصميم الحملات والمطبوعات', 'تصميم وتخطيط للحملات والكتالوجات والمطبوعات التحريرية — من عنصر واحد إلى حملة كاملة بزاوية ٣٦٠ درجة.'],
+    ['الأدوات والمواقع الإلكترونية', 'تصميم وبناء أدوات ومواقع إلكترونية صغيرة — من المفهوم وتصميم الواجهة إلى بناء فعلي وجاهز للنشر.']
+  ];
+
+  // Videos shown at the top of a project page: slot -> files in videos/ (poster = images/web/full/vposter-<name>.webp).
+  // Slots 25-29 are film-only projects (their single 'hero' image is the poster frame).
+  videos = {
+    0: ['havva-dose-more-than-a-lifestyle', 'havva-dose-suhoor-aesthetic'],
+    21: ['ctrl-leather-jackets-release'],
+    24: ['four-emotions-of-being'],
+    25: ['hyatt-centric-not-a-service'],
+    26: ['schneider-power-of-the-invisible'],
+    27: ['lasijj-launching-copy'],
+    28: ['according-to-the-kid'],
+    29: ['ctrl-crafted-to-rule-life']
+  };
+  aiServiceList = [
+    ['توليد الصور وتحسينها', 'أدوات توليد الصور بالذكاء الاصطناعي للمفاهيم والخلفيات وتنويع العناصر، إلى جانب معالجة دقيقة للوصول إلى نتيجة جاهزة للإنتاج.'],
+    ['أنظمة العمل التوليدية وهندسة البرومبت', 'أنظمة برومبت مخصصة وخطوط أنابيب توليد تُدمج مع سير العمل الإبداعي الحالي — مفاهيم أسرع دون التنازل عن الإدارة الفنية.'],
+    ['تبني الذكاء الاصطناعي وتمكين الفرق', 'تدقيق سير عمل الفريق وتدريب المصممين والمديرين الفنيين على استخدام أدوات الذكاء الاصطناعي بمسؤولية وفعالية في الإنتاج.']
+  ];
+
+  // [الاسم، الرقم، الصور، العميل، التخصص، السنة، الوصف، الدور]
+  projects = [
+    ['مترو — نبيذ العام', 4, ['hero','a','b','c','d','e'], 'مترو ألمانيا', 'ملصقات وتغليف', '2025', 'هوية وتغليف لجائزة نبيذ العام — نظام بصري يعمل على ملصق صغير على الرف وعلى لافتة بارتفاع المتجر بالقدر نفسه.', 'مدير فني'],
+    ['بيمن', 19, ['hero','a','b','c','d','e'], 'Beymen', 'إدارة فنية', '2024', 'فخامة معمارية: حملة أزياء راقية مبنية على قطع هندسية في الديكور وإضاءة حادة موجهة.', 'مدير فني'],
+    ['Hyatt Centric Cairo West — ليست خدمة', 25, ['hero'], 'Hyatt Centric Cairo West', 'فيلم', '—', 'فيلم علامة للفندق — "ليست خدمة".', 'مدير فني'],
+    ['مروان بابلو — ملصقات مرسومة', 8, ['img'], 'مروان بابلو', 'ملصق تجريبي', '2023', 'سلسلة ملصقات تجريبية للفنان، مرسومة ومركّبة يدوياً.', 'مصمم ورسّام'],
+    ['CTRL — الجاكيتات', 2, ['hero','a','b','c','d','e'], 'CTRL', 'إدارة فنية', '2024', 'تخريب المؤسسي — إدارة فنية داخل الاستوديو بوقفات صارمة تمثالية ولوحة ألوان شبه وحشية.', 'مدير فني'],
+    ['شنايدر إلكتريك — قوة اللامرئي', 26, ['hero'], 'Schneider Electric', 'فيلم', '—', 'فيلم عن الأنظمة غير المرئية التي تُبقي كل شيء يعمل.', 'مدير فني'],
+    ['حوّا دوز', 0, ['hero','a','b','c','d','e'], 'Havva Dose', 'إدارة فنية', '2024', 'أناقة حنينية — إكسسوارات مصوّرة أمام معمار تراثي، لمعان وذهب في مواجهة الحجر الخام.', 'مدير فني'],
+    ['المسافر', 16, ['img'], 'مشروع شخصي', 'تصميم ملصقات', '2021', 'عمل ملصق عن الحركة والمسافة.', 'مصمم'],
+    ['LASIJJ — نص الإطلاق', 27, ['hero'], 'LASIJJ', 'فيلم', '—', 'فيلم إطلاق لـ LASIJJ يقوده النص.', 'مدير فني'],
+    ['بوآند', 5, ['hero','a','b','c','d','g'], 'Boand', 'هوية بصرية', '2023', 'نظام هوية كامل — العلامة، الخطوط، الألوان والتطبيقات.', 'مصمم هوية'],
+    ['كوب ٢٨ — الإمارات', 10, ['hero','a','b','c','d'], 'كوب ٢٨ الإمارات', 'تصميم حملات', '2023', 'مواد الحملة والفعاليات لبرنامج الرئاسة الإماراتية.', 'مدير فني'],
+    ['وفقاً للطفل', 28, ['hero'], 'مشروع شخصي', 'فيلم', '—', 'فيلم قصير يُروى من منظور طفل.', 'مدير فني'],
+    ['سلسلة بلوم', 14, ['hero','a','b','c','d','f'], 'مهرجان موسيقي', 'تصميم ملصقات', '2021', 'سلسلة ملصقات تجريبية لمهرجان موسيقي.', 'مصمم'],
+    ['CTRL — الأحرف الأولى', 1, ['hero','a','b','c','d','e'], 'CTRL', 'إدارة فنية', '2024', 'الزيّ اليومي — إدارة فنية قائمة على الموقع، وقفات عفوية، وشوارع حقيقية.', 'مدير فني'],
+    ['CTRL — صُنع ليحكم الحياة', 29, ['hero'], 'CTRL', 'فيلم', '2024', 'فيلم حملة CTRL.', 'مدير فني'],
+    ['سيجموند تي في', 7, ['hero','a','b','c','d','i'], 'Sigmund TV', 'هوية بصرية', '2023', 'هوية بصرية لمنصة إعلامية: الشعار، سلوك الحركة والنظام على الشاشة.', 'مصمم هوية'],
+    ['حرّية', 17, ['img'], 'مشروع شخصي', 'تصميم ملصقات', '2021', 'ملصق احتجاجي مبني على كلمة واحدة.', 'مصمم'],
+    ['مترو — يوم الأعمال الخاصة', 3, ['hero','a','b','c','f'], 'مترو ألمانيا', 'إدارة فنية للحملات', '2025', 'حملة تجزئة شاملة تحتفي بأصحاب الأعمال المستقلين — من أغلفة الطبليات إلى صفحات الكتالوج.', 'مدير فني'],
+    ['PRAY NO MORE', 6, ['hero','a','b','h'], 'PRAY NO MORE', 'هوية وملصقات', '2023', 'هوية ونظام ملصقات لعلامة ملابس شوارع.', 'مصمم هوية'],
+    ['غلاف ألبوم — بليز', 15, ['img'], 'Blaze', 'غلاف ألبوم', '2021', 'عمل فني للغلاف يوازي طاقة الألبوم.', 'مصمم'],
+    ['الصمت خلف الشاشة', 9, ['hero','a','b','c','d','g'], 'حركة اجتماعية', 'تصميم ملصقات', '2023', 'حملة ملصقات عمّا لا يُقال على الإنترنت.', 'مصمم'],
+    ['د. سوس — إلى حيث ستذهب', 13, ['hero','c'], 'مشروع أغلفة كتب', 'تصميم غلاف كتاب', '2023', 'إعادة تصور لغلاف كلاسيكية د. سوس.', 'مصمم'],
+    ['CTRL — الدنيم', 18, ['hero','a','b','c','d','e'], 'CTRL', 'إدارة فنية', '2024', 'فصل الدنيم من سلسلة حملات CTRL.', 'مدير فني'],
+    ['CTRL — التراكسوت', 20, ['hero', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'], 'CTRL', 'إدارة فنية', '2024', 'فصل التراكسوت من حملة CTRL — ملابس رياضية سوداء تقنية أمام الفولاذ الأزرق العميق وقطع الديكور.', 'مدير فني'],
+    ['CTRL — الجاكيت الجلدي', 21, ['hero', 'a', 'b', 'c', 'd', 'e', 'f', 'g'], 'CTRL', 'إدارة فنية', '2024', 'فصل الجاكيت الجلدي من سلسلة حملات CTRL.', 'مدير فني'],
+    ['دوبل تري', 22, ['hero', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'], 'حملة ضيافة', 'إدارة فنية', '—', 'إدارة فنية لأسلوب الحياة في فندق — مشاهد على المسبح وفي الردهة والصالة بألوان دافئة مشمسة.', 'مدير فني'],
+    ['نيكون', 23, ['hero', 'a', 'b', 'c', 'd', 'e', 'f', 'g'], 'Nikon', 'إدارة فنية', '—', 'صور أزياء وجمال عالية التباين بالأسود والأحمر والأبيض لعلامة كاميرات.', 'مدير فني'],
+    ['المشاعر الأربعة للوجود', 24, ['hero', 'a', 'b', 'c'], 'مشروع شخصي', 'تصور وتصوير', '—', 'الغضب والخوف والسعادة والحزن — أربع لوحات مزدوجة تجمع وقفة كاملة مع بورتريه قريب.', 'مدير فني']
+  ];
+
+  // size: 'thumb' (grid) or 'full' (gallery and project pages). Originals stay in images/slots and images/reel.
+  srcFor(suf, si, size = 'full') {
+    const name = suf !== 'img' ? `proj-${suf}-${si}` : ([0, 1, 18, 19].indexOf(si) > -1 ? `reel-${si}` : `proj-img-${si}`);
+    return `images/web/${size}/${name}.webp`;
+  }
+
+  componentDidMount() {
+    this._key = (e) => {
+      const { project, service, profile, mode } = this.state;
+      if (e.key === 'Escape') {
+        if (project !== null) this.setState({ project: null });
+        else if (service || profile) this.setState({ service: null, profile: false });
+        else if (mode === 'gallery') this.setState({ mode: 'grid' });
+      } else if (project !== null && e.key === 'ArrowLeft') this.step(1);
+      else if (project !== null && e.key === 'ArrowRight') this.step(-1);
+    };
+    window.addEventListener('keydown', this._key);
+  }
+  componentWillUnmount() { window.removeEventListener('keydown', this._key); }
+
+  ar(n) { return String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]); }
+
+  countAr(n) {
+    if (n === 1) return 'صورة واحدة';
+    if (n === 2) return 'صورتان';
+    if (n <= 10) return `${this.ar(n)} صور`;
+    return `${this.ar(n)} صورة`;
+  }
+
+  onActivate(fn) {
+    return (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
+  }
+
+  flat() {
+    const out = [];
+    this.projects.forEach((p, gi) => p[2].forEach((suf, i) => out.push({
+      gi, name: i === 0 ? p[0] + (this.videos[p[1]] ? '  ▶' : '') : '', num: this.ar(i + 1),
+      hasPreview: i === 0 && p[1] >= 25, noPreview: !(i === 0 && p[1] >= 25), previewSrc: `videos/previews/${(this.videos[p[1]] || [''])[0]}.mp4`, project: p[0],
+      src: this.srcFor(suf, p[1], 'thumb'), big: this.srcFor(suf, p[1]), alt: `${p[0]} — صورة ${i + 1}`
+    })));
+    return out;
+  }
+
+  openProject(gi) {
+    this.setState({ project: gi }, () => { if (this.projRef.current) this.projRef.current.scrollTop = 0; });
+  }
+
+  step(dir) {
+    const n = this.projects.length;
+    this.openProject(((this.state.project + dir) % n + n) % n);
+  }
+
+  renderVals() {
+    const { hover, mode, look, profile, project } = this.state;
+    const items = this.flat();
+    const cells = items.map((it) => {
+      const on = hover === null ? false : hover === it.gi;
+      const open = () => this.openProject(it.gi);
+      return Object.assign({}, it, {
+        opacity: on ? '1' : (hover === null ? '0.8' : '0.16'),
+        labelColor: on ? '#ffffff' : (hover === null ? '#8a8a8a' : '#3a3a3a'),
+        enter: () => this.setState({ hover: it.gi }),
+        leave: () => this.setState({ hover: null }),
+        open,
+        key: this.onActivate(open)
+      });
+    });
+    const galleryItems = items.map((it) => {
+      const open = () => this.openProject(it.gi);
+      return Object.assign({}, it, { open, key: this.onActivate(open) });
+    });
+    const n = this.projects.length;
+    const p = project === null ? null : this.projects[project];
+    const prev = p ? this.projects[(project - 1 + n) % n] : null;
+    const next = p ? this.projects[(project + 1) % n] : null;
+    const svIdx = this.state.service;
+    const svList = svIdx ? (svIdx.type === 'ai' ? this.aiServiceList : this.serviceList) : null;
+    const svItem = svList ? svList[svIdx.i] : null;
+    const mkOpen = (type, i) => () => this.setState({ service: { type, i } });
+    const mkSvc = (type) => (s, i) => { const open = mkOpen(type, i); return { name: s[0], open, key: this.onActivate(open) }; };
+    return {
+      services: this.serviceList.map(mkSvc('design')),
+      aiServices: this.aiServiceList.map(mkSvc('ai')),
+      hasService: !!svItem,
+      svName: svItem ? svItem[0] : '',
+      svDesc: svItem ? svItem[1] : '',
+      closeService: () => this.setState({ service: null }),
+      cells,
+      galleryItems,
+      isGallery: mode === 'gallery',
+      isProfile: profile,
+      hasProject: !!p,
+      projRef: this.projRef,
+      pName: p ? p[0] : '',
+      pClient: p ? p[3] : '',
+      pDiscipline: p ? p[4] : '',
+      pYear: p ? this.ar(p[5]) : '',
+      pDescription: p ? p[6] : '',
+      pRole: p ? p[7] : '',
+      pCount: p ? (p[1] >= 25 ? 'فيلم واحد' : this.countAr(p[2].length)) : '',
+      pVideos: p ? (this.videos[p[1]] || []).map((k) => ({ src: `videos/${k}.mp4`, poster: `images/web/full/vposter-${k}.webp` })) : [],
+      pImages: p && p[1] < 25 ? p[2].map((suf, i) => ({ src: this.srcFor(suf, p[1]), alt: `${p[0]} — ${i + 1}` })) : [],
+      prevName: prev ? prev[0] : '',
+      nextName: next ? next[0] : '',
+      prevProject: () => this.step(-1),
+      nextProject: () => this.step(1),
+      closeProject: () => this.setState({ project: null }),
+      clipPrep: (e) => { const v = e.target; v.muted = true; v.loop = true; if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; const p = v.play(); if (p && p.catch) p.catch(() => {}); },
+      capNatural: (e) => { const im = e.target; if (im.naturalWidth) im.style.maxWidth = im.naturalWidth + 'px'; },
+      stageStyle: look === 'tilt'
+        ? 'perspective:1400px;transform:rotateX(26deg) scale(.88);transform-origin:50% 0;transition:transform .8s cubic-bezier(.2,.8,.2,1)'
+        : 'transform:none;transition:transform .8s cubic-bezier(.2,.8,.2,1)',
+      gridColor: mode === 'grid' ? '#fff' : 'rgba(255,255,255,.42)',
+      galleryColor: mode === 'gallery' ? '#fff' : 'rgba(255,255,255,.42)',
+      normalColor: look === 'normal' ? '#fff' : 'rgba(255,255,255,.42)',
+      tiltColor: look === 'tilt' ? '#fff' : 'rgba(255,255,255,.42)',
+      setGrid: () => this.setState({ mode: 'grid' }),
+      setGallery: () => this.setState({ mode: 'gallery' }),
+      setNormal: () => this.setState({ look: 'normal' }),
+      setTilt: () => this.setState({ look: 'tilt' }),
+      openProfile: (e) => { e.preventDefault(); this.setState({ profile: true }); },
+      closeProfile: () => this.setState({ profile: false })
+    };
+  }
+}
+</script>
+</body>
+</html>
