@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mohamedaboushanab.com/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohamedaboushanab.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mohamedaboushanab.com/ar.html"/>
+  </url>
+  <url>
+    <loc>https://mohamedaboushanab.com/ar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohamedaboushanab.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mohamedaboushanab.com/ar.html"/>
+  </url>
+  <url>
+    <loc>https://mohamedaboushanab.com/profile.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://mohamedaboushanab.com/cv.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+</urlset>
