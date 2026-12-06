@@ -30,11 +30,20 @@
   }
   @media (max-width:900px){
     [data-head]{grid-template-columns:1fr 1fr !important;row-gap:28px !important}
-    [data-grid]{grid-template-columns:repeat(2,1fr) !important;grid-auto-rows:auto !important;row-gap:56px !important}
+    [data-head] > div:nth-child(5){grid-row:3 / span 2}
+    [data-head] > div:nth-child(6){grid-column:2;grid-row:3}
+    [data-head] > div:nth-child(7){grid-column:2;grid-row:4;text-align:start !important;align-items:flex-start !important}
+    [data-grid]{grid-template-columns:repeat(2,minmax(0,1fr)) !important;grid-auto-rows:auto !important;row-gap:56px !important}
     [data-proj]{grid-template-columns:1fr !important}
     [data-proj] > div:first-child{position:static !important}
   }
   @media (max-width:600px){
+    [data-head]{row-gap:22px !important;padding-top:22px !important}
+    [data-spacer]{height:7vh !important}
+    [data-label]{font-size:15px !important;gap:10px}
+    [data-label] > span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+    [data-cell]{min-width:0}
+    [data-label] > span:last-child{flex:none}
     [data-look]{display:none !important}
     [data-pill]{font-size:16px !important;padding:7px 14px !important}
   }
@@ -79,7 +88,7 @@
     </div>
   </div>
 
-  <div style="height:22vh"></div>
+  <div data-spacer="" style="height:22vh"></div>
 
   <div style="{{ stageStyle }}">
     <div data-grid="" style="display:grid;grid-template-columns:repeat(7,1fr);column-gap:26px;row-gap:40px;grid-auto-rows:auto;align-items:start;padding:0 28px">
