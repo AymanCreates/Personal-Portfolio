@@ -158,7 +158,7 @@
         </div>
         <div style="display:flex;flex-direction:column;gap:28px;padding:28px 28px 140px">
           <sc-for list="{{ pVideos }}" as="vd" hint-placeholder-count="1">
-            <figure style="margin:0;text-align:center"><video src="{{ vd.src }}" poster="{{ vd.poster }}" controls playsinline preload="metadata" style="max-width:100%;max-height:88vh;background:#000"></video></figure>
+            <figure style="margin:0;text-align:center"><video src="{{ vd.src }}" poster="{{ vd.poster }}" controls playsinline preload="metadata" onLoadedMetadata="{{ vidCtl }}" style="max-width:100%;max-height:88vh;background:#000"></video></figure>
           </sc-for>
           <sc-for list="{{ pImages }}" as="im" hint-placeholder-count="3">
             <figure style="margin:0">
@@ -354,6 +354,7 @@ class Component extends DCLogic {
       prevProject: () => this.step(-1),
       nextProject: () => this.step(1),
       closeProject: () => this.setState({ project: null }),
+      vidCtl: (e) => { e.target.controls = true; },
       clipPrep: (e) => { const v = e.target; v.muted = true; v.loop = true; if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; const p = v.play(); if (p && p.catch) p.catch(() => {}); },
       capNatural: (e) => { const im = e.target; if (im.naturalWidth) im.style.maxWidth = im.naturalWidth + 'px'; },
       stageStyle: look === 'tilt'
